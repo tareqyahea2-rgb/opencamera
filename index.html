@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera Access</title>
+</head>
+<body>
+    <h1>Open Camera from Button</h1>
+    
+    <!-- A standard button that the user will click -->
+    <button id="cameraButton">Open Camera</button>
+
+    <!-- 
+      An invisible input element with the "capture" attribute.
+      "accept" ensures only images are an option, and "capture" hints
+      to the browser to use the device's camera directly, especially on mobile.
+      Setting display: none; makes it invisible.
+    -->
+    <input type="file" id="cameraInput" accept="image/*" capture="user" style="display: none;">
+    
+    <!-- An image tag to display the captured photo -->
+    <h2>Captured Image:</h2>
+    <img id="output" style="max-width: 100%; max-height: 400px;">
+
+    <script src="script.js"></script>
+</body>
+</html>
